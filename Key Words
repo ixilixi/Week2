@@ -1,0 +1,52 @@
+1. Cell-Free Massive MIMO (Multiple-Input, Multiple-Output)
+
+Definition: MIMO is a technology that uses multiple antennas at both the transmitter (e.g., base station) and receiver (e.g., mobile device) to improve communication performance, such as throughput and reliability.
+Massive MIMO refers to a large number of antennas (sometimes hundreds or even thousands) being used at the base station to serve many users simultaneously, typically in a cellular context.
+Cell-Free Massive MIMO extends this concept to cell-free networks, where multiple access points (APs) are deployed over a wide area. Rather than a single centralized base station, many APs work together cooperatively to serve the users, sharing the processing load via centralized CPUs.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+2. Network Deployment
+
+Definition: This refers to the process of installing and setting up the physical and software components of a telecommunications network. This can include:
+Base stations (or APs in a cell-free system),
+Network infrastructure (such as routers, switches, and fronthaul/backhaul links),
+Software for managing traffic, users, and services.
+
+Challenges in Context:
+In cell-free networks, the deployment involves distributing a large number of APs across an area, which can be expensive and logistically difficult to manage.
+Efficient network deployment is crucial for ensuring that the system can handle increasing demand, provide coverage in various environments, and remain cost-effective.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+3. Downlink Beamforming
+
+Definition: Beamforming is a signal processing technique used to focus the transmission of signals in specific directions rather than broadcasting signals in all directions.
+
+Downlink refers to the transmission from the network (base station or AP) to the user device (like a smartphone).
+
+Beamforming allows the base station or AP to send stronger, more focused signals to users in specific locations, improving signal quality and reducing interference for other users.
+
+Why It’s Important in Cell-Free Networks:
+
+In a cell-free architecture, beamforming allows the cooperative coordination between multiple APs to create a more precise, user-centered communication beam, which helps in reducing interference and improving the performance for users across a large area.
+
+Beamforming enhances the capacity and efficiency of the system by directing signals to users who need them most, rather than wasting energy on transmitting broadly.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+4. Adaptive Mode Selection
+
+Definition: Adaptive mode selection refers to the network's ability to dynamically switch between different operational modes or configurations depending on the current network conditions, such as:
+Traffic demand (e.g., high traffic vs. low traffic),
+User mobility (e.g., stationary users vs. mobile users),
+Available resources (e.g., APs, bandwidth, power).
+
+Examples of Adaptive Modes:
+A network may use a cellular mode (traditional base station coverage) when user density is low and a cell-free mode (distributed APs) when traffic density increases.
+Adaptive mode selection could also involve switching between different beamforming techniques (e.g., static vs. dynamic) or between centralized and decentralized processing.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
